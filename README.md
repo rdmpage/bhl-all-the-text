@@ -12,6 +12,7 @@ WHERE InstitutionName='Museums Victoria'
 ORDER BY BarCode, ItemID, CAST(SequenceOrder AS SIGNED);
 ```
 
-This creates URL stubs to fetch text from the AWS copy of BHL content. Appending the url to `https://bhl-open-data.s3.us-east-2.amazonaws.com/ocr/` will retrieve the OCR text for a page.
+This creates URL stubs to fetch text from the AWS copy of BHL content. Appending the url to `https://bhl-open-data.s3.us-east-2.amazonaws.com/ocr/` will retrieve the OCR text for a page. The code to pad `SequenceOrder` came from https://stackoverflow.com/a/9603175
+
 
 
